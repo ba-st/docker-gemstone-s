@@ -49,7 +49,7 @@ RUN dpkg --add-architecture i386 \
 
 
 ## Download GemStone from GemTalk Systems
-FROM alpine:3.24 AS download
+FROM alpine:3.25 AS download
 
 ARG GS_ARCH
 ARG GS_MAJOR_VERSION
